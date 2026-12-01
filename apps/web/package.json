@@ -23,7 +23,7 @@
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-hook-form": "^7.0.0",
-    "react-router-dom": "^7.0.0",
+    "react-router-dom": "^7.18.7",
     "sweetalert2": "^11.26.25",
     "sweetalert2-react-content": "^5.1.2",
     "tailwind-merge": "^3.0.0",
